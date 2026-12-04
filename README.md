@@ -1,4 +1,4 @@
-# Infinity wallpaper
+# Samsung Galaxy S8 Live Wallpaper Port
 
 The Galaxy S8+ Infinity live wallpaper, running on a newer Galaxy phone the way it ran on the S8+: one wallpaper that flows from the Always On Display to the lock screen to the home screen. All six colours are included (Black, Orchid, Silver, Blue, Gold, Pink).
 
