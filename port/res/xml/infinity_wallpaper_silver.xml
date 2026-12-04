@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wallpaper xmlns:android="http://schemas.android.com/apk/res/android"
+    android:supportsAmbientMode="true"
+    android:thumbnail="@drawable/keyguard_default_wallpaper_thumbnail_silver"
+    android:description="@string/infinity_description" />

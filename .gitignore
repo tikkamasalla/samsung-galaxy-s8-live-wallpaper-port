@@ -1,0 +1,5 @@
+/build/*
+!/build/infinity-wallpaper.apk
+!/build/infinity-hooks.apk
+__pycache__/
+*.pyc

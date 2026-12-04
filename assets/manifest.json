@@ -1,0 +1,236 @@
+[
+ {
+  "file": "textures_astc/infinity_lockscreen_background.astc",
+  "size": 600496,
+  "what": "ASTC 8x8 block, 1080x2220 px, lock/AOD full-screen background texture (BackgroundSystem.textureLock, alpha-faded); PNG preview infinity_lockscreen_background.png",
+  "variant_use": "black"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_background_blue.astc",
+  "size": 600496,
+  "what": "ASTC 8x8 block, 1080x2220 px, lock/AOD full-screen background texture (BackgroundSystem.textureLock, alpha-faded); PNG preview infinity_lockscreen_background_blue.png",
+  "variant_use": "blue"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_background_gold.astc",
+  "size": 600496,
+  "what": "ASTC 8x8 block, 1080x2220 px, lock/AOD full-screen background texture (BackgroundSystem.textureLock, alpha-faded); PNG preview infinity_lockscreen_background_gold.png",
+  "variant_use": "gold"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_background_orchid.astc",
+  "size": 600496,
+  "what": "ASTC 8x8 block, 1080x2220 px, lock/AOD full-screen background texture (BackgroundSystem.textureLock, alpha-faded); PNG preview infinity_lockscreen_background_orchid.png",
+  "variant_use": "orchid"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_background_pink.astc",
+  "size": 600496,
+  "what": "ASTC 8x8 block, 1080x2220 px, lock/AOD full-screen background texture (BackgroundSystem.textureLock, alpha-faded); PNG preview infinity_lockscreen_background_pink.png",
+  "variant_use": "pink"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_background_silver.astc",
+  "size": 600496,
+  "what": "ASTC 8x8 block, 1080x2220 px, lock/AOD full-screen background texture (BackgroundSystem.textureLock, alpha-faded); PNG preview infinity_lockscreen_background_silver.png",
+  "variant_use": "silver"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_effect.astc",
+  "size": 748816,
+  "what": "ASTC 8x8 block, 2597x1148 px, tangram atlas texture (TangramSystem.textureMap; sliced by PSD_VERTEX_DATA quads); PNG preview infinity_lockscreen_effect.png",
+  "variant_use": "black"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_effect_blue.astc",
+  "size": 1091680,
+  "what": "ASTC 8x8 block, 2881x1508 px, tangram atlas texture (TangramSystem.textureMap; sliced by PSD_VERTEX_DATA quads); PNG preview infinity_lockscreen_effect_blue.png",
+  "variant_use": "blue"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_effect_gold.astc",
+  "size": 908528,
+  "what": "ASTC 8x8 block, 2546x1424 px, tangram atlas texture (TangramSystem.textureMap; sliced by PSD_VERTEX_DATA quads); PNG preview infinity_lockscreen_effect_gold.png",
+  "variant_use": "gold"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_effect_orchid.astc",
+  "size": 1092112,
+  "what": "ASTC 8x8 block, 3451x1260 px, tangram atlas texture (TangramSystem.textureMap; sliced by PSD_VERTEX_DATA quads); PNG preview infinity_lockscreen_effect_orchid.png",
+  "variant_use": "orchid"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_effect_pink.astc",
+  "size": 1260256,
+  "what": "ASTC 8x8 block, 2129x2357 px, tangram atlas texture (TangramSystem.textureMap; sliced by PSD_VERTEX_DATA quads); PNG preview infinity_lockscreen_effect_pink.png",
+  "variant_use": "pink"
+ },
+ {
+  "file": "textures_astc/infinity_lockscreen_effect_silver.astc",
+  "size": 1290256,
+  "what": "ASTC 8x8 block, 3068x1673 px, tangram atlas texture (TangramSystem.textureMap; sliced by PSD_VERTEX_DATA quads); PNG preview infinity_lockscreen_effect_silver.png",
+  "variant_use": "silver"
+ },
+ {
+  "file": "thumbnails/ic_wallpapers_infinity.webp",
+  "size": 708,
+  "what": "small picker category icon",
+  "variant_use": "all"
+ },
+ {
+  "file": "thumbnails/keyguard_default_wallpaper_thumbnail.jpg",
+  "size": 134667,
+  "what": "picker thumbnail JPG (android:thumbnail of the wallpaper meta-data xml)",
+  "variant_use": "black"
+ },
+ {
+  "file": "thumbnails/keyguard_default_wallpaper_thumbnail_blue.jpg",
+  "size": 148446,
+  "what": "picker thumbnail JPG (android:thumbnail of the wallpaper meta-data xml)",
+  "variant_use": "blue"
+ },
+ {
+  "file": "thumbnails/keyguard_default_wallpaper_thumbnail_gold.jpg",
+  "size": 138230,
+  "what": "picker thumbnail JPG (android:thumbnail of the wallpaper meta-data xml)",
+  "variant_use": "gold"
+ },
+ {
+  "file": "thumbnails/keyguard_default_wallpaper_thumbnail_orchid.jpg",
+  "size": 159842,
+  "what": "picker thumbnail JPG (android:thumbnail of the wallpaper meta-data xml)",
+  "variant_use": "orchid"
+ },
+ {
+  "file": "thumbnails/keyguard_default_wallpaper_thumbnail_pink.jpg",
+  "size": 127736,
+  "what": "picker thumbnail JPG (android:thumbnail of the wallpaper meta-data xml)",
+  "variant_use": "pink"
+ },
+ {
+  "file": "thumbnails/keyguard_default_wallpaper_thumbnail_silver.jpg",
+  "size": 115463,
+  "what": "picker thumbnail JPG (android:thumbnail of the wallpaper meta-data xml)",
+  "variant_use": "silver"
+ },
+ {
+  "file": "xml/keyguard_infinity_preview.xml.binxml",
+  "size": 1668,
+  "what": "picker preview layout (KeyguardInfinityPreview, view-based approximation, not the GL engine)",
+  "variant_use": "preview only"
+ },
+ {
+  "file": "shaders/color_fragment_shader.glsl",
+  "size": 392,
+  "what": "GLSL ES 1.00 fragment shader; ColorShaderProgram: flat vertex-color gradient strips (home gradient, smoke), alpha uniform u_Opacity",
+  "variant_use": "all"
+ },
+ {
+  "file": "shaders/color_vertex_shader.glsl",
+  "size": 278,
+  "what": "GLSL ES 1.00 vertex shader; ColorShaderProgram: flat vertex-color gradient strips (home gradient, smoke), alpha uniform u_Opacity",
+  "variant_use": "all"
+ },
+ {
+  "file": "shaders/particle_fragment_shader.glsl",
+  "size": 601,
+  "what": "GLSL ES 1.00 fragment shader; GalaxyParticleShaderProgram: GL_POINTS particle cloud",
+  "variant_use": "all"
+ },
+ {
+  "file": "shaders/particle_vertex_shader.glsl",
+  "size": 805,
+  "what": "GLSL ES 1.00 vertex shader; GalaxyParticleShaderProgram: GL_POINTS particle cloud",
+  "variant_use": "all"
+ },
+ {
+  "file": "shaders/simple_texture_fragment_shader.glsl",
+  "size": 297,
+  "what": "GLSL ES 1.00 fragment shader; TangramTextureShaderProgram: tangram quads sampled from atlas (u_MaskUnit on texture unit 1), per-quad X/Y offset uniforms",
+  "variant_use": "all"
+ },
+ {
+  "file": "shaders/simple_texture_vertex_shader.glsl",
+  "size": 506,
+  "what": "GLSL ES 1.00 vertex shader; TangramTextureShaderProgram: tangram quads sampled from atlas (u_MaskUnit on texture unit 1), per-quad X/Y offset uniforms",
+  "variant_use": "all"
+ },
+ {
+  "file": "shaders/texture_fragment_shader.glsl",
+  "size": 274,
+  "what": "GLSL ES 1.00 fragment shader; TextureShaderProgram: lock background textured full-screen quad, alpha uniform u_Opacity",
+  "variant_use": "all"
+ },
+ {
+  "file": "shaders/texture_vertext_shader.glsl",
+  "size": 281,
+  "what": "GLSL ES 1.00 vertex shader; TextureShaderProgram: lock background textured full-screen quad, alpha uniform u_Opacity",
+  "variant_use": "all"
+ },
+ {
+  "file": "xml/infinity_wallpaper.xml.binxml",
+  "size": 272,
+  "what": "compiled <wallpaper> meta-data (decoded text in decomp/systemui_res/resources/res/xml)",
+  "variant_use": "black"
+ },
+ {
+  "file": "xml/infinity_wallpaper_blue.xml.binxml",
+  "size": 272,
+  "what": "compiled <wallpaper> meta-data (decoded text in decomp/systemui_res/resources/res/xml)",
+  "variant_use": "blue"
+ },
+ {
+  "file": "xml/infinity_wallpaper_brown.xml.binxml",
+  "size": 240,
+  "what": "compiled <wallpaper> meta-data (decoded text in decomp/systemui_res/resources/res/xml)",
+  "variant_use": "brown"
+ },
+ {
+  "file": "xml/infinity_wallpaper_gold.xml.binxml",
+  "size": 272,
+  "what": "compiled <wallpaper> meta-data (decoded text in decomp/systemui_res/resources/res/xml)",
+  "variant_use": "gold"
+ },
+ {
+  "file": "xml/infinity_wallpaper_orchid.xml.binxml",
+  "size": 272,
+  "what": "compiled <wallpaper> meta-data (decoded text in decomp/systemui_res/resources/res/xml)",
+  "variant_use": "orchid"
+ },
+ {
+  "file": "xml/infinity_wallpaper_pink.xml.binxml",
+  "size": 272,
+  "what": "compiled <wallpaper> meta-data (decoded text in decomp/systemui_res/resources/res/xml)",
+  "variant_use": "pink"
+ },
+ {
+  "file": "xml/infinity_wallpaper_purple.xml.binxml",
+  "size": 240,
+  "what": "compiled <wallpaper> meta-data (decoded text in decomp/systemui_res/resources/res/xml)",
+  "variant_use": "purple"
+ },
+ {
+  "file": "xml/infinity_wallpaper_silver.xml.binxml",
+  "size": 272,
+  "what": "compiled <wallpaper> meta-data (decoded text in decomp/systemui_res/resources/res/xml)",
+  "variant_use": "silver"
+ },
+ {
+  "file": "data/lockscreen_infinity_adaptive_color.json",
+  "size": 584,
+  "what": "extracted constant tables (see INFINITY-MAP.md)",
+  "variant_use": "see file"
+ },
+ {
+  "file": "data/static_float_arrays_from_clinit.json",
+  "size": 13657,
+  "what": "extracted constant tables (see INFINITY-MAP.md)",
+  "variant_use": "see file"
+ },
+ {
+  "file": "data/theme_tables.json",
+  "size": 15692,
+  "what": "extracted constant tables (see INFINITY-MAP.md)",
+  "variant_use": "see file"
+ }
+]

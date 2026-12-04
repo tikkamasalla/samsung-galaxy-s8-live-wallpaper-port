@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Infinity wallpaper</string>
+    <string name="infinity_description">Samsung Infinity wallpaper (original engine)</string>
+    <string name="label_black">Infinity Black</string>
+    <string name="label_orchid">Infinity Orchid</string>
+    <string name="label_silver">Infinity Silver</string>
+    <string name="label_blue">Infinity Blue</string>
+    <string name="label_gold">Infinity Gold</string>
+    <string name="label_pink">Infinity Pink</string>
+</resources>

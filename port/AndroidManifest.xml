@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.infinity.wallpaper">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+    <uses-feature android:glEsVersion="0x00020000" android:required="true" />
+    <uses-feature android:name="android.software.live_wallpaper" android:required="true" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <application
+        android:label="@string/app_name"
+        android:allowBackup="false">
+        <service
+            android:name="com.infinity.wallpaper.CalibrationWallpaper"
+            android:label="Infinity panel test chart"
+            android:exported="true"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/infinity_wallpaper" />
+        </service>
+        <service
+            android:name="com.android.systemui.infinity.InfinityWallpaperBlack"
+            android:label="@string/label_black"
+            android:exported="true"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/infinity_wallpaper" />
+        </service>
+        <service
+            android:name="com.android.systemui.infinity.InfinityWallpaperOrchid"
+            android:label="@string/label_orchid"
+            android:exported="true"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/infinity_wallpaper_orchid" />
+        </service>
+        <service
+            android:name="com.android.systemui.infinity.InfinityWallpaperSilver"
+            android:label="@string/label_silver"
+            android:exported="true"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/infinity_wallpaper_silver" />
+        </service>
+        <service
+            android:name="com.android.systemui.infinity.InfinityWallpaperBlue"
+            android:label="@string/label_blue"
+            android:exported="true"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/infinity_wallpaper_blue" />
+        </service>
+        <service
+            android:name="com.android.systemui.infinity.InfinityWallpaperGold"
+            android:label="@string/label_gold"
+            android:exported="true"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/infinity_wallpaper_gold" />
+        </service>
+        <service
+            android:name="com.android.systemui.infinity.InfinityWallpaperPink"
+            android:label="@string/label_pink"
+            android:exported="true"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/infinity_wallpaper_pink" />
+        </service>
+    </application>
+</manifest>

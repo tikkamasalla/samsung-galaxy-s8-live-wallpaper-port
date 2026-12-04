@@ -1,0 +1,44 @@
+{
+ "black": [
+  "#ffd4defa",
+  "#ffdcd7fa",
+  "#ffbbccfa",
+  "#ffc7befa",
+  "#fff0f2fa"
+ ],
+ "blue": [
+  "#ffd9dbfa",
+  "#ffe0edfa",
+  "#ffc0c3fa",
+  "#ffc8e1fa",
+  "#fffafafa"
+ ],
+ "gold": [
+  "#fffaecd9",
+  "#fffae1dc",
+  "#fffae1c0",
+  "#fffaccc3",
+  "#fffaf6f5"
+ ],
+ "orchid": [
+  "#ffe0cafa",
+  "#fffacff4",
+  "#ffd3b1fa",
+  "#fffab7f1",
+  "#fffae8f8"
+ ],
+ "pink": [
+  "#fffad4d2",
+  "#fffad9f3",
+  "#fffabbb8",
+  "#fffac0ee",
+  "#fffaf2f8"
+ ],
+ "silver": [
+  "#ffd2cdfa",
+  "#fffadcd9",
+  "#ffbbb4fa",
+  "#fffac4c0",
+  "#fffaf3f2"
+ ]
+}
